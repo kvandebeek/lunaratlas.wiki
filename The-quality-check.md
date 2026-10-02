@@ -5,7 +5,7 @@ make the result untrustworthy, it says so and stops.
 
 This is deliberate. A wrong label placed confidently is worse than no label.
 
-![A photo refused by the quality check](images/quality-refused.png)
+![A photo refused by the quality check](https://raw.githubusercontent.com/wiki/kvandebeek/lunaratlas/images/quality-refused.png)
 
 ## What it measures
 
@@ -39,11 +39,11 @@ reasonable — the gate cannot know that a soft night was the only clear night y
 
 What you lose is confidence, not the result. The photo keeps a warning in the viewer's status bar:
 
-![The quality warning in the status bar](images/viewer-quality-chip.jpg)
+![The quality warning in the status bar](https://raw.githubusercontent.com/wiki/kvandebeek/lunaratlas/images/viewer-quality-chip.jpg)
 
 Click it and you get the full explanation again, with the measurement:
 
-![The quality warning explained](images/viewer-quality-explained.jpg)
+![The quality warning explained](https://raw.githubusercontent.com/wiki/kvandebeek/lunaratlas/images/viewer-quality-explained.jpg)
 
 The warning is remembered with the photo, so you cannot forget later why a name sits slightly off a
 crater.

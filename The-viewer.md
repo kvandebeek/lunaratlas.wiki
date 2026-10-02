@@ -3,7 +3,7 @@
 The viewer is where you actually use the result: look around, find things, measure, annotate, and decide
 which names belong in the picture you will export.
 
-![The viewer](images/viewer.jpg)
+![The viewer](https://raw.githubusercontent.com/wiki/kvandebeek/lunaratlas/images/viewer.jpg)
 
 Four areas:
 
@@ -31,7 +31,7 @@ LunarAtlas does not draw 6500 names at once. A crater is named when it is at lea
 on your screen, so zooming in brings in smaller features, and names that would collide give way to the
 more important ones (type first, then size).
 
-![Zoomed in near Copernicus](images/viewer-zoomed.jpg)
+![Zoomed in near Copernicus](https://raw.githubusercontent.com/wiki/kvandebeek/lunaratlas/images/viewer-zoomed.jpg)
 
 The **Detail** slider in the Layers panel changes that threshold if you want more or fewer names, and
 **Label size** changes how big they are drawn.
@@ -40,13 +40,13 @@ The **Detail** slider in the Layers panel changes that threshold if you want mor
 
 Press `/` or click the search box and start typing. It searches all the names in your picture.
 
-![Searching for a name](images/viewer-search.jpg)
+![Searching for a name](https://raw.githubusercontent.com/wiki/kvandebeek/lunaratlas/images/viewer-search.jpg)
 
 Pick a result and the viewer flies there and selects it.
 
 ## Clicking a name
 
-![A feature card](images/viewer-feature-card.jpg)
+![A feature card](https://raw.githubusercontent.com/wiki/kvandebeek/lunaratlas/images/viewer-feature-card.jpg)
 
 Clicking a name selects the feature, outlines it, and opens a card with what the gazetteer knows about
 it: its kind, diameter, position, and where that is in your picture.
@@ -59,7 +59,7 @@ clears the selection.
 
 Press `M`, click where you want to start, click where you want to end.
 
-![Measuring a distance](images/viewer-measure.jpg)
+![Measuring a distance](https://raw.githubusercontent.com/wiki/kvandebeek/lunaratlas/images/viewer-measure.jpg)
 
 The distance is the real one along the Moon's curved surface (a great circle), not a flat ruler on your
 photo. Click a saved measurement to adjust or delete it. Measurements are saved with the photo and are
@@ -80,7 +80,7 @@ drawn into exports.
 
 Draw an arrow and a panel opens beside it, offering the names nearby as ready-made labels:
 
-![Annotating with an arrow](images/viewer-annotate.jpg)
+![Annotating with an arrow](https://raw.githubusercontent.com/wiki/kvandebeek/lunaratlas/images/viewer-annotate.jpg)
 
 Everything you draw can be moved (drag it) and reshaped (drag its square handles), recoloured, resized,
 and made dashed. `⌘Z` / `Ctrl+Z` undoes, `⇧⌘Z` redoes.
@@ -90,13 +90,13 @@ and made dashed. `⌘Z` / `Ctrl+Z` undoes, `⇧⌘Z` redoes.
 Drag a name and it moves; a thin dashed line stays, pointing at the feature it belongs to, so the picture
 stays honest.
 
-![A moved name keeps a line to its feature](images/viewer-moved-name.jpg)
+![A moved name keeps a line to its feature](https://raw.githubusercontent.com/wiki/kvandebeek/lunaratlas/images/viewer-moved-name.jpg)
 
 You can also recolour or resize a single name from its card. All of this is kept, and used by the export.
 
 ## The Layers panel
 
-![Craters switched off](images/viewer-layers-off.jpg)
+![Craters switched off](https://raw.githubusercontent.com/wiki/kvandebeek/lunaratlas/images/viewer-layers-off.jpg)
 
 | Switch | What it controls |
 |---|---|
@@ -111,7 +111,7 @@ You can also recolour or resize a single name from its card. All of this is kept
 
 The counts on the right tell you how many of each are in this picture.
 
-![The lat/lon grid](images/viewer-grid.jpg)
+![The lat/lon grid](https://raw.githubusercontent.com/wiki/kvandebeek/lunaratlas/images/viewer-grid.jpg)
 
 **Names on the night side** — hide, dim, or show. The default is hide: LunarAtlas knows where the Sun
 was, so it knows which features are in darkness. Showing them is useful on a crescent, when most of the
@@ -135,7 +135,7 @@ start and tell you why, rather than quietly exporting the wrong thing.
 
 The panels fold themselves away when there is no room:
 
-![The viewer in a small window](images/viewer-narrow.jpg)
+![The viewer in a small window](https://raw.githubusercontent.com/wiki/kvandebeek/lunaratlas/images/viewer-narrow.jpg)
 
 ## Next
 

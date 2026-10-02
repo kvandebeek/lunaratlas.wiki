@@ -6,7 +6,7 @@ The rule LunarAtlas never breaks: your picture is never enlarged. 1:1 or smaller
 
 Press **Export** in the viewer's status bar.
 
-![The export dialog](images/export-dialog.png)
+![The export dialog](https://raw.githubusercontent.com/wiki/kvandebeek/lunaratlas/images/export-dialog.png)
 
 The preview on the right is the real thing, in miniature, and follows every choice you make.
 
@@ -18,7 +18,7 @@ The preview on the right is the real thing, in miniature, and follows every choi
 | **Current view** | Exactly what you are looking at now. |
 | **Around feature** | The area around the name you have selected. Select one first. |
 
-![Exporting the current view](images/export-current-view.png)
+![Exporting the current view](https://raw.githubusercontent.com/wiki/kvandebeek/lunaratlas/images/export-current-view.png)
 
 ## Scale — how big the file is
 
@@ -52,11 +52,11 @@ The **Output** line at the bottom always says exactly what you will get.
 
 A whole disk, exported at 1800 px with everything on:
 
-![An exported full disk](images/export-whole-disk.jpg)
+![An exported full disk](https://raw.githubusercontent.com/wiki/kvandebeek/lunaratlas/images/export-whole-disk.jpg)
 
 The same photo, exported around Copernicus, sized from the crater's own diameter:
 
-![An export around Copernicus](images/export-around-copernicus.jpg)
+![An export around Copernicus](https://raw.githubusercontent.com/wiki/kvandebeek/lunaratlas/images/export-around-copernicus.jpg)
 
 Names are drawn in one colour, with maria in larger spaced capitals and a soft shadow so they stay
 readable over bright terrain. Night-side names are dimmed or hidden by where the Sun actually was.

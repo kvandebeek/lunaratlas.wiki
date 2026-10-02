@@ -20,14 +20,14 @@ camera's EXIF, or from you. See [Your first photo](Your-first-photo).
 The scale of the picture — how many kilometres one pixel covers — narrows the search enormously. The
 first time you open a close-up, LunarAtlas asks:
 
-![The equipment question](images/equipment-asked.png)
+![The equipment question](https://raw.githubusercontent.com/wiki/kvandebeek/lunaratlas/images/equipment-asked.png)
 
 - **Telescope** — a name you will recognise, and its focal length in mm *without* a barlow.
 - **Barlow** — none, a standard factor, or your own. A barlow's real factor depends on how far it sits
   from the camera, so LunarAtlas searches 15 % either side of what you give.
 - **Camera** — search by model or by sensor:
 
-![Searching for the camera](images/equipment-camera.png)
+![Searching for the camera](https://raw.githubusercontent.com/wiki/kvandebeek/lunaratlas/images/equipment-camera.png)
 
   A camera that is not in the list needs only its pixel size in µm. Set the binning if you binned.
 
@@ -42,19 +42,19 @@ you own has to be tried.
 
 Once it is placed, a close-up behaves like any other photo:
 
-![A close-up named](images/viewer-closeup.jpg)
+![A close-up named](https://raw.githubusercontent.com/wiki/kvandebeek/lunaratlas/images/viewer-closeup.jpg)
 
 ## Settings
 
 Everything is editable afterwards from **Settings**, at the bottom of the home page.
 
-![Settings](images/settings.png)
+![Settings](https://raw.githubusercontent.com/wiki/kvandebeek/lunaratlas/images/settings.png)
 
 Add as many telescopes, barlows and cameras as you own. LunarAtlas then combines them.
 
 ### Your setups
 
-![Your setups](images/settings-setups.png)
+![Your setups](https://raw.githubusercontent.com/wiki/kvandebeek/lunaratlas/images/settings-setups.png)
 
 Every telescope × barlow × camera combination, with its focal length, image scale, field of view, and how
 much Moon it shows. **Untick the ones you never use** — each setup left ticked is another scale to
@@ -62,7 +62,7 @@ search, so close-ups are found faster when the list is honest.
 
 ### Your observing site
 
-![The observing site](images/settings-site.png)
+![The observing site](https://raw.githubusercontent.com/wiki/kvandebeek/lunaratlas/images/settings-site.png)
 
 Optional. Where you are on Earth shifts how the Moon is tilted, by up to about 1° (parallax). Leave it
 empty and LunarAtlas computes from the Earth's centre, which is close enough for most photos.
