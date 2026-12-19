@@ -7,14 +7,19 @@ missions that mapped the Moon and the people who published the results openly.
 
 | What | Who | Used for |
 |---|---|---|
-| **Gazetteer of Planetary Nomenclature** | USGS Astrogeology / IAU | Every name, its position, its class and its diameter. 9087 lunar features. |
+| **Gazetteer of Planetary Nomenclature** | USGS Astrogeology / IAU | Every name, its position, its class and its diameter. 9087 lunar features in the current download; USGS updates the list. |
 | **LROC WAC empirically normalized 643 nm mosaic** | NASA / GSFC / Arizona State University | The albedo map: what the Moon reflects, independent of lighting. |
 | **LOLA gridded elevation, LDEM 16 and 64 px/degree** | NASA / GSFC | The shape of the Moon, lit from where the Sun actually was, which is what your photo is matched against. |
+| **LROC global mare boundaries** | NASA / Arizona State University; Nelson, Koeber, Daud, Robinson, Watters, Banks & Williams (2014), *Mapping lunar maria extents and lobate scarps using LROC image products*, LPSC 45, 2861 | The real outlines of the maria, lakes and marshes. |
 
 Landing-site positions are approximate.
 
-All of it is downloaded on first use, each file checked against a known SHA-256 and fetched only from an
-explicit list of allowed hosts. Nothing is bundled into the app and nothing is redistributed.
+The reference maps and the app's current Gazetteer name cache are downloaded on first use, each file checked
+against a known SHA-256 and fetched only from an explicit list of allowed hosts. The packaged app also includes
+a dated feature-knowledge snapshot: IAU facts, original source-linked articles and references to mission images.
+The snapshot files have recorded SHA-256 hashes. Mission photographs and LROC image previews are linked to their
+source records; their image pixels are not bundled with the app. A published image credit is attribution, not a
+verified statement of ownership or permission to republish it.
 
 ## The fonts
 

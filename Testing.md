@@ -1,6 +1,6 @@
 # Testing LunarAtlas
 
-1.0.1 is a first release. It has been built and measured on a Mac, and tested automatically on Windows
+1.2.1 is an early release. It has been built and measured on a Mac, and tested automatically on Windows
 and Linux, but almost all of its real use so far has been by one person with one telescope.
 
 That is the gap. If you have a photo and twenty minutes, you can close it.
@@ -41,11 +41,13 @@ In rough order of how much it would help:
 
 Please check [Limits](Limits) before reporting — these are known, measured, and documented:
 
-- steeply oblique views of the limb (near the pole, grazing angle) do not locate;
+- steeply oblique views of the limb (near the pole, grazing angle) may not locate. This has improved
+  in 1.1.0 — long-focus limb panels that used to be refused now locate — but not every such view will
+  work;
 - very thin crescents without a capture time often do not locate;
 - close-ups always need a capture time;
 - names on the unlit side are extrapolated and can be a few pixels out;
-- maria have no real outlines, only craters do.
+- bays inside a mare (Sinus Iridum, Sinus Medii) have no outline of their own, only a centre mark.
 
 ## How to report it
 

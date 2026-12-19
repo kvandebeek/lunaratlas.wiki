@@ -29,7 +29,7 @@ It handles full disks, any phase, mosaics, and close-ups that do not show the ed
 | **[Close-ups and your equipment](Close-ups-and-equipment)** | Photos without the Moon's edge in them, and why LunarAtlas asks what took them. |
 | **[The quality check](The-quality-check)** | Why a photo can be refused, what each reason means, and how to override it. |
 | **[Troubleshooting](Troubleshooting)** | It will not start, it cannot find the Moon, the download fails. |
-| **[Testing](Testing)** | 1.0.1 is a first release. What to try, and what is most useful to report. |
+| **[Testing](Testing)** | 1.2.1 is an early release. What to try, and what is most useful to report. |
 | **[Limits](Limits)** | What LunarAtlas does not do, honestly. |
 
 ## Going deeper
@@ -47,7 +47,7 @@ It handles full disks, any phase, mosaics, and close-ups that do not show the ed
 
 ## What you need
 
-A photo of the Moon, as a TIFF, PNG or JPEG. Nothing else: no coordinates, no plate solving, no
+A photo of the Moon, as a TIFF, PNG, JPEG or FITS. Nothing else: no coordinates, no plate solving, no
 calibration. A capture time helps, and is required for close-ups — see
 [Close-ups and your equipment](Close-ups-and-equipment).
 

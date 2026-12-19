@@ -3,31 +3,37 @@
 What LunarAtlas does not do, and where it is known to fall short. Everything here is measured, not
 guessed.
 
+## Large mosaics
+
+Use classic TIFF for 16-bit images. BigTIFF is unsupported. Keep each side at or below 32,766 pixels
+and the image at or below 400 megapixels. A smaller image may still need several gigabytes of memory
+and temporary disk space. If the image exceeds a limit, export a smaller copy or crop in LunarMosaic
+and keep your full-resolution original.
+
 ## It refuses rather than guesses
 
 This is the design decision everything else follows from. Across a batch of 590+ test files there were
 **zero** cases of "positioned confidently, but more than 1° from the truth". When the evidence is not
 there, LunarAtlas says it cannot place the photo.
 
-The cost is that some legitimate photos are refused.
+The cost is that some legitimate photos are refused. For those you can place the photo yourself from
+landmarks you recognise (`lunaratlas.py align`, or **Place it by hand** in the app); it is then marked as
+positioned by hand, never passed off as found.
 
-## Known: steeply oblique views of the limb
+## Long focal lengths
 
-Photos showing the Moon's edge at a grazing angle — mosaic panels or single-channel frames near the pole,
-often near the terminator too — do not locate. In the test set, 7 of 101 unedited originals were of this
-kind.
+At 3000–4000 mm and beyond, the Moon is 12 000 px or more across, and a close-up is a small piece of it.
+Two kinds of frame needed care, and both are now handled:
 
-Two things compound:
+- **A frame with the Moon's edge in it.** The edge is then only a gently curved arc, and almost all of
+  the terrain lies very close to the limb. LunarAtlas places such a frame from the arc itself, with the
+  capture time, and checks it against the terrain right up to the edge. Two 3000 mm limb panels that
+  used to be refused, one of them near the north pole, now locate in about 25 seconds.
+- **A small region of interest.** A 640 × 480 crop at 4000 mm covers less than 100 km of the Moon. Such a
+  frame is searched more finely. One that covers too little to search at all (under about 70 km across
+  at its scale) is refused with that reason.
 
-1. **The circle fit is unstable on a shallow arc.** When the visible limb is only gently curved across
-   the frame, fitting a circle to it is ill-conditioned: small noise swings the fitted centre and radius
-   wildly. LunarAtlas detects this and refuses, rather than returning nonsense.
-2. **The close-up fallback does not rescue it.** The blind search comes back with no terrain matches on
-   these frames; extreme foreshortening near the limb plus partial shadow is a harder matching problem
-   than a normal tight crop.
-
-Status: observed, not fixed. It refuses cleanly, so it is safe — but it means some good photos never
-auto-locate.
+A frame of a featureless stretch of mare can still be impossible to place, at any focal length.
 
 ## Very thin crescents without a timestamp
 
@@ -47,14 +53,13 @@ The smooth correction field is fitted on the sunlit terrain and extrapolated ont
 it can be off by up to about 4 pixels. That is why night-side names are hidden by default; `dim` and
 `show` are there when you want them anyway.
 
-## Maria have no real outlines
+## Bays and marshes inside a mare have no outline of their own
 
-Clicking a crater draws its rim, because the gazetteer gives each crater a centre and a diameter, and
-craters are close enough to circular for that to be true.
-
-Maria are not. Mare Imbrium's entry is one centre and a nominal 1145 km diameter, but Imbrium is a
-pear-shaped basin — a circle that size would be plain wrong and would swallow its neighbours. Real mare
-outlines need true boundary polygons, which LunarAtlas does not have. Deferred rather than approximated.
+Clicking a mare, lake or marsh draws its real outline, from the LROC global mare map (Nelson et al. 2014),
+which traces the lava itself. That map draws a bay that is part of a larger mare — Sinus Iridum in Mare
+Imbrium, Sinus Medii, Palus Putredinis — as part of that mare, so those keep a small circle at their centre
+rather than an invented boundary. Rilles and ridges are names at one point, and an elongated crater is drawn as
+the circle the gazetteer's diameter gives.
 
 ## Landing-site positions are approximate
 
@@ -72,6 +77,6 @@ Good enough to point at the right place, not survey data.
 
 ## Platform caveat
 
-Developed and measured on macOS (Apple silicon). Windows and Linux are built and tested automatically on
-every change, but have had far less use on real hardware. If something is wrong there, please
+Developed and measured on macOS (Apple silicon). Windows and Linux are tested automatically every week,
+and every change gets a quick check, but they have had far less use on real hardware. If something is wrong there, please
 [say so](https://github.com/kvandebeek/lunaratlas/issues).

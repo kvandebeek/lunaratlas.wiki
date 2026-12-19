@@ -7,6 +7,14 @@ Security → **Open Anyway**. Once. See [Installing](Installing).
 
 **Windows: "Windows protected your PC"** — same thing. **More info** → **Run anyway**.
 
+**Windows: it opens in the browser, not in a window of its own** — the Edge WebView2 runtime is missing
+or broken. Everything works the same in the browser. To get the window back, install the WebView2 Runtime
+from Microsoft.
+
+**Linux: no browser opens** — the app could not start one (a minimal install without `xdg-open`, say).
+Started from a terminal, it prints a line `no browser could be started: open file:///…/Open LunarAtlas.html
+in a browser`: open that file in any browser.
+
 **Nothing happens when I start it again** — it is already running. LunarAtlas allows one copy at a time;
 starting it again brings the existing window forward. If no window appears, use **Quit LunarAtlas** on
 the page and start it again.
@@ -14,9 +22,12 @@ the page and start it again.
 ## "The Moon maps could not be downloaded"
 
 The first run needs an internet connection, once, for about 145 MB (plus 530 MB at the first close-up).
-Check the connection and try again — an interrupted download is resumed, not restarted from zero.
+Check the connection and try again — an interrupted download of the Moon maps (the albedo mosaic, the
+elevation models, the mare outlines) is resumed where it stopped, not restarted from zero, and is checked
+against its known checksum when it is complete. The list of names, which USGS updates, is fetched whole.
 
-If you are behind a strict proxy or firewall, the downloads go to NASA and USGS hosts only.
+If you are behind a strict proxy or firewall, the maps and names come from NASA and USGS hosts only
+(plus GitHub, if you asked for a font that is not bundled); see [Files and folders](Files-and-folders).
 
 ## "The Moon could not be found in this photo"
 
@@ -29,6 +40,13 @@ In order of likelihood:
    image may simply have nothing to match.
 4. **A very thin crescent with no timestamp.** These are genuinely hard; see [Limits](Limits).
 5. **It is not a photo of the Moon.** It happens.
+
+If you can recognise a few features in it yourself, press **Place it by hand**. Click a crater or mare you
+know, type its name (the list offers every IAU name), and do the same for two or three more, spread over the
+photo. LunarAtlas fits the Moon to them and shows, for each landmark, how far it is from where the fit puts it,
+with the big craters and maria drawn where the fit expects them. If they sit on their features, **Use this
+fit**: the photo opens with all its names, marked as placed by hand. Without a capture time, give four
+landmarks or more.
 
 ## The photo was refused by the quality check
 
@@ -66,7 +84,8 @@ to search.
 
 ## An export did not appear
 
-- Exports go to `Pictures/LunarAtlas`, beside the copy of the photo, not beside your original.
+- Exports go beside the photo LunarAtlas has open: usually the copy in `Pictures/LunarAtlas`, not your
+  original. A photo handed over by LunarMosaic is opened in place, so its export is in LunarMosaic's folder.
 - If your drawings could not be saved, the export refuses to start and says so, rather than exporting
   something that does not match what you see.
 
